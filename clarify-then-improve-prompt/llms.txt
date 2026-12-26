@@ -1,0 +1,14 @@
+# clarify-then-improve-prompt
+
+> Type A chat instruction for any AI chat app with project or custom instructions.
+> Improves a raw prompt after at most three clarifying questions; returns a change
+> log and the improved prompt, and never carries out the prompt's task.
+
+## File manifest
+
+| File | Purpose |
+|------|---------|
+| prompt.md | The instruction, English, paste-ready: input boundary, clarification limit, optimization scope, Type A/B structures, self-check, delivery format |
+| prompt.zh.md | The same rules in Chinese, paste-ready |
+| README.md | Install steps, usage, design spec, changes from v2, test results, known limits |
+| llms.txt | This index |

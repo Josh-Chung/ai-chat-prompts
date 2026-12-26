@@ -1,0 +1,12 @@
+# AI Chat Prompts
+
+> Two paste-ready chat instructions for AI chat apps with project or custom
+> instructions, in English and Chinese. MIT license.
+
+| Path | Purpose |
+|------|---------|
+| clarify-then-improve-prompt/ | Improves a prompt after at most three questions; never runs it |
+| improve-then-answer/ | Refines a request, then answers it as a domain expert or mentor |
+
+In each folder: prompt.md (English), prompt.zh.md (Chinese), README.md (usage,
+tests, known limits), llms.txt (index).
